@@ -3,3 +3,14 @@
 .top-actions .back-toolbox:hover { background: #0f5f2d; color: #fff; }
 .top-actions .back-toolbox:focus-visible { outline: 3px solid rgba(21, 122, 59, .35); outline-offset: 2px; }
 .top-actions .back-toolbox[hidden] { display: none; }
+/* 嵌在平台內時，視窗高度較矮：精簡開場文字，避免和左上 SDGs 按鈕重疊 */
+@media (max-height: 760px) {
+  html.in-platform .welcome { bottom: 150px; }
+  html.in-platform .welcome .eyebrow, html.in-platform .welcome-foot { display: none; }
+  html.in-platform .welcome h1 { font-size: 2.2rem; margin-bottom: 10px; }
+  html.in-platform .welcome-copy { font-size: .9rem; line-height: 1.7; margin-bottom: 14px; }
+}
+@media (max-height: 620px) {
+  html.in-platform .welcome-copy { display: none; }
+  html.in-platform .welcome h1 { font-size: 1.9rem; }
+}
