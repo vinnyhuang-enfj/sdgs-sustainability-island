@@ -1,0 +1,5 @@
+/* ［返回智慧工具箱］：比照蔬食餐廳情報站的綠色按鈕 */
+.top-actions .back-toolbox { background: #157a3b; color: #fff; font-weight: 700; }
+.top-actions .back-toolbox:hover { background: #0f5f2d; color: #fff; }
+.top-actions .back-toolbox:focus-visible { outline: 3px solid rgba(21, 122, 59, .35); outline-offset: 2px; }
+.top-actions .back-toolbox[hidden] { display: none; }

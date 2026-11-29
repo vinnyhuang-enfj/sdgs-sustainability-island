@@ -1,0 +1,1776 @@
+{
+  "site": {
+    "title": "佛光永續島",
+    "slug": "sdgs-sustainability-island",
+    "tagline": "佛光永續島 匯聚 佛光山 × 綠色公益基金會 × 佛光永續學院 × 佛光大學應用科技與設計學院 四個組織的 SDGs 行動，讓你即時掌握動態、互動探索永續實踐。",
+    "author": "",
+    "contact": "",
+    "audience": "一般大眾",
+    "language": "zh-TW",
+    "mascot": {
+      "name": "Vinny",
+      "description": "3D Q 版長髮女孩，笑容開朗，戴著金蓮徽章編織帽，身穿紅白 BLIA 上衣、白褲白鞋，右手比出圓圈手勢，掛著印有金色和平鴿的紅提袋。"
+    }
+  },
+  "opening": "從一念善意出發，走訪四座島，把永續帶回日常。",
+  "islands": [
+    {
+      "id": "center",
+      "name": "佛光永續島",
+      "intro": "四島的起點，也是善意的交會處。",
+      "landmark": "迎賓港・中央圖書館",
+      "organization": "群島總覽",
+      "sdgs": [
+        4,
+        17
+      ],
+      "position": [
+        0,
+        0
+      ],
+      "radius": 12,
+      "npc": "Vinny",
+      "role": "旅程嚮導",
+      "story": [
+        "從一念善意出發，走訪四座島，把永續帶回日常。",
+        "可以自由閱讀，也可以建立冒險者，收集四枚島章。",
+        "圖書館收錄案例來源；遊戲任務與獎勵屬示意，不代表真實捐助或減碳成果。"
+      ],
+      "hint": "先看來源卡，再留意機構、行動與生活應用。",
+      "demo": "場景、角色及任務為遊戲示意；案例以原始來源為準。",
+      "sections": [
+        {
+          "title": "出發之前",
+          "text": "自由導覽能閱讀全部內容。RPG 模式提供居民挑戰、島章護照與學習證書；不必填寫真實姓名。",
+          "sources": [
+            "S1",
+            "S2"
+          ],
+          "sdgs": [
+            4,
+            17
+          ]
+        },
+        {
+          "title": "地圖與文獻城市",
+          "text": "群島是原創示意配置，北方以示意座標為準。每座島對應一個主題；房屋對應來源卡。案例屋可點入來源卡，完整書目另在圖書館查閱。綠屋頂代表目標或指南，金屋頂代表課程，赭屋頂代表新聞或成果，灰屋頂代表原文待確認；窗戶只作裝飾，不暗示未知的作者人數。",
+          "sources": [],
+          "sdgs": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "island-01",
+      "name": "環保心保島",
+      "intro": "認識佛光山如何把「環保與心保」融入環境教育、低碳生活與場館管理。",
+      "landmark": "靜心庭園・環境教育館",
+      "organization": "佛光山",
+      "sdgs": [
+        4,
+        12,
+        13
+      ],
+      "position": [
+        -24,
+        -16
+      ],
+      "radius": 8.7,
+      "npc": "心禾",
+      "role": "環境教育館員",
+      "story": [
+        "從奉茶節水、低碳飲食與日常選擇，認識環保與心保。",
+        "先閱讀環境教育案例，再想一項今天就能開始的練習。",
+        "我的故事依案例改寫；我是原創遊戲居民。"
+      ],
+      "hint": "先看來源卡，再留意機構、行動與生活應用。",
+      "demo": "場景、角色及任務為遊戲示意；案例以原始來源為準。",
+      "sections": [
+        {
+          "title": "環境教育，從日常開始",
+          "text": "佛陀紀念館的環境教育課程，以奉茶節水、低碳蔬食等生活議題連結環境與心靈環保。",
+          "sources": [
+            "F1"
+          ],
+          "sdgs": [
+            4,
+            12
+          ]
+        },
+        {
+          "title": "場館管理與環境教育",
+          "text": "閱讀佛陀紀念館與環境部的公開資料，認識場館如何推動能源管理及環境教育。獲獎與盤查資訊依來源卡所列日期呈現。",
+          "sources": [
+            "F2",
+            "F4"
+          ],
+          "sdgs": [
+            4,
+            13
+          ]
+        },
+        {
+          "title": "今天的一項練習",
+          "text": "教學示意：從節水、惜食、自備餐具選擇一項。任務完成後，寫在心裡，今天就試一次。",
+          "sources": [
+            "F1"
+          ],
+          "sdgs": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "island-02",
+      "name": "綠色行動島",
+      "intro": "跟著綠色公益基金會認識森林復育與低碳飲食，找到自己能參與的行動。",
+      "landmark": "海岸跑道・森林復育區・蔬食市集",
+      "organization": "綠色公益基金會",
+      "sdgs": [
+        2,
+        3,
+        12,
+        13,
+        15,
+        17
+      ],
+      "position": [
+        24,
+        -16
+      ],
+      "radius": 9.3,
+      "npc": "森芽",
+      "role": "行動資料館員",
+      "story": [
+        "這裡串起運動公益、森林復育與低碳飲食三條路。",
+        "了解原生樹種與適地適種，再到市集看看四項評鑑標準。",
+        "站內交換只是小遊戲，真實公益行動請參考原始活動來源。"
+      ],
+      "hint": "先看來源卡，再留意機構、行動與生活應用。",
+      "demo": "場景、角色及任務為遊戲示意；案例以原始來源為準。",
+      "sections": [
+        {
+          "title": "VEGRUN 復蔬公益路跑",
+          "text": "沿海岸跑道認識運動、蔬食與公益參與。示意補給站鼓勵自備水壺、補充飲水與減少一次性用品；站內任務不等於實際捐贈。",
+          "sources": [
+            "G3"
+          ],
+          "sdgs": [
+            2,
+            3,
+            12
+          ]
+        },
+        {
+          "title": "森林覺醒 × T-Earth",
+          "text": "從森林復育與基地案例，學習適地適種及棲地照顧。原生樹種與外來入侵植物須依場域辨識；遊戲不鼓勵自行移除野外植物。",
+          "sources": [
+            "G1",
+            "G5"
+          ],
+          "sdgs": [
+            13,
+            15,
+            17
+          ]
+        },
+        {
+          "title": "綠・蔬食評鑑指南",
+          "text": "以料理、空間、服務、低碳飲食四項公開標準練習觀察餐飲體驗。市集攤位是遊戲示意，真實餐廳請看指南名錄。",
+          "sources": [
+            "G7",
+            "G8"
+          ],
+          "sdgs": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "island-03",
+      "name": "永續學習島",
+      "intro": "跟著佛光永續學院從碳盤查學到生態踏查，把永續知識帶回日常與社區。",
+      "landmark": "自然教室・步雲逵示意步道",
+      "organization": "佛光永續學院",
+      "sdgs": [
+        4,
+        13,
+        15
+      ],
+      "position": [
+        -23,
+        18
+      ],
+      "radius": 9,
+      "npc": "露葉",
+      "role": "森林觀察館員",
+      "story": [
+        "看見森林的層次，也練習觀察棲地的細節。",
+        "活動交通、用電與餐飲，都可以列入排放來源的觀察。",
+        "步道與森林是教學示意，不代表實地位置或物種分布。"
+      ],
+      "hint": "先看來源卡，再留意機構、行動與生活應用。",
+      "demo": "場景、角色及任務為遊戲示意；案例以原始來源為準。",
+      "sections": [
+        {
+          "title": "自然永續與學習路徑",
+          "text": "補充文件列有自然永續培訓與活動碳盤查學習路徑。專刊原頁如無法讀取，來源卡標示待確認，不將課程資格描述成已驗證認證。",
+          "sources": [
+            "L1",
+            "L2"
+          ],
+          "sdgs": [
+            4,
+            13
+          ]
+        },
+        {
+          "title": "步雲逵森林觀察",
+          "text": "依戶外課程紀錄認識森林演替與生物多樣性。此處用樹冠、灌木及地被呈現森林分層；模型與動物配置為教學示意。",
+          "sources": [
+            "L3"
+          ],
+          "sdgs": [
+            4,
+            15
+          ]
+        },
+        {
+          "title": "辨識排放來源",
+          "text": "自編練習：籌辦一場活動時，可先整理參與者交通、場地用電與餐飲等可能的排放來源。這裡不提供未經計算的減碳數字。",
+          "sources": [],
+          "sdgs": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "island-04",
+      "name": "科技設計島",
+      "intro": "走進佛光大學應用科技與設計學院，看師生如何用設計、數位工具和地方合作實踐永續。",
+      "landmark": "設計工坊・地方共創展區",
+      "organization": "佛光大學應用科技與設計學院",
+      "sdgs": [
+        4,
+        11,
+        12,
+        17
+      ],
+      "position": [
+        24,
+        18
+      ],
+      "radius": 9,
+      "npc": "巧杉",
+      "role": "設計資料館員",
+      "story": [
+        "設計可以從地方的生活與材料出發。",
+        "看看茶生態導覽與農業副產物再利用案例，再規劃自己的循環方案。",
+        "真實成果附原始來源，工坊與設計挑戰則是教學示意。"
+      ],
+      "hint": "先看來源卡，再留意機構、行動與生活應用。",
+      "demo": "場景、角色及任務為遊戲示意；案例以原始來源為準。",
+      "sections": [
+        {
+          "title": "未來設計與地方實踐",
+          "text": "從校方課綱看永續城鄉與在地實踐如何進入設計教育，再觀察地方生活中的需求。",
+          "sources": [
+            "D1",
+            "D2"
+          ],
+          "sdgs": [
+            4,
+            11
+          ]
+        },
+        {
+          "title": "茶生態與循環材料",
+          "text": "校方成果介紹包含茶生態 APP 導覽與以農業廢棄物再製的紅茶柚花線香。學習案例的思考方式，再規劃自己的示意提案。",
+          "sources": [
+            "D3",
+            "D4"
+          ],
+          "sdgs": [
+            12,
+            17
+          ]
+        },
+        {
+          "title": "設計一條地方導覽路線",
+          "text": "自編練習：先了解場域，再整理故事與停留點，最後用清楚的導覽方式串連。尊重在地需求，避免只把技術當成目的。",
+          "sources": [
+            "D2",
+            "D3"
+          ],
+          "sdgs": [
+            11,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "sdgs": [
+    {
+      "id": 1,
+      "name": "消除貧窮",
+      "description": "讓每個人擁有基本生活保障與機會。",
+      "color": "#b1223d",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 2,
+      "name": "消除飢餓",
+      "description": "讓人人獲得足夠且有營養的食物。",
+      "color": "#9a7414",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 3,
+      "name": "健康與福祉",
+      "description": "支持每個年齡層的健康生活。",
+      "color": "#337e40",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 4,
+      "name": "優質教育",
+      "description": "讓每個人都能公平學習，持續成長。",
+      "color": "#a42d39",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 5,
+      "name": "性別平等",
+      "description": "讓不同性別都享有平等權利與機會。",
+      "color": "#b9372d",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 6,
+      "name": "淨水與衛生",
+      "description": "讓人人享有安全用水與衛生環境。",
+      "color": "#177c9a",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 7,
+      "name": "可負擔的潔淨能源",
+      "description": "讓潔淨、可靠的能源更容易取得。",
+      "color": "#927006",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 8,
+      "name": "合宜工作與經濟成長",
+      "description": "支持有尊嚴的工作與包容的經濟發展。",
+      "color": "#91334a",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 9,
+      "name": "產業、創新與基礎建設",
+      "description": "建立可靠的建設，促進創新與永續產業。",
+      "color": "#b25323",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 10,
+      "name": "減少不平等",
+      "description": "減少社會與國家之間的不平等。",
+      "color": "#a72d66",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 11,
+      "name": "永續城鄉",
+      "description": "讓城鄉更安全、包容、韌性與永續。",
+      "color": "#a76816",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 12,
+      "name": "責任消費與生產",
+      "description": "珍惜資源，改善生產與消費方式。",
+      "color": "#8a782a",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 13,
+      "name": "氣候行動",
+      "description": "一起應對氣候變遷與它帶來的影響。",
+      "color": "#35663c",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 14,
+      "name": "海洋生態",
+      "description": "保護海洋與海岸，永續使用海洋資源。",
+      "color": "#157ea2",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 15,
+      "name": "陸域生態",
+      "description": "保護森林、陸地生態與生物多樣性。",
+      "color": "#46802c",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 16,
+      "name": "和平、正義與健全制度",
+      "description": "促進和平、公正與能負責的制度。",
+      "color": "#1c6588",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    },
+    {
+      "id": 17,
+      "name": "夥伴關係",
+      "description": "透過合作與資源共享，一起實現目標。",
+      "color": "#25465e",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "url": "https://globalgoals.tw/",
+      "un": "https://sdgs.un.org/goals"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "island": "island-01",
+      "prompt": "佛陀紀念館的環境教育課程，適合用哪一項日常練習延伸？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "奉茶時珍惜用水"
+        },
+        {
+          "id": "o1",
+          "text": "只關心遊戲分數"
+        },
+        {
+          "id": "o2",
+          "text": "把所有用品用完就丟"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "節水是能帶回日常的環境教育練習。",
+      "source": "F1",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q02",
+      "island": "island-01",
+      "prompt": "本島環境教育課程案例的來源機構是哪裡？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "佛陀紀念館"
+        },
+        {
+          "id": "o1",
+          "text": "遊戲中的蔬食攤販"
+        },
+        {
+          "id": "o2",
+          "text": "原創角色心禾"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "居民是遊戲示意；案例來源是佛陀紀念館。",
+      "source": "F1",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q03",
+      "island": "island-01",
+      "prompt": "外出用餐時，哪個選擇呼應責任消費？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "依需要取餐，珍惜食物"
+        },
+        {
+          "id": "o1",
+          "text": "拿超過需要的餐點"
+        },
+        {
+          "id": "o2",
+          "text": "每次都丟棄可重複用的餐具"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "按需要取餐與惜食，是責任消費的自編情境練習。",
+      "source": null,
+      "label": "自編練習題"
+    },
+    {
+      "id": "q04",
+      "island": "island-02",
+      "prompt": "蔬食評鑑公開的四項標準是哪一組？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "料理、空間、服務、低碳飲食"
+        },
+        {
+          "id": "o1",
+          "text": "招牌、人氣、折扣、音量"
+        },
+        {
+          "id": "o2",
+          "text": "速度、粉絲、包裝、價格"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "指南列出料理、空間、服務與低碳飲食。",
+      "source": "G7",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q05",
+      "island": "island-02",
+      "prompt": "森林復育時，較適合的思考方式是？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "依場域了解原生樹種，適地適種"
+        },
+        {
+          "id": "o1",
+          "text": "任何樹都種得越密越好"
+        },
+        {
+          "id": "o2",
+          "text": "只挑長得最快的外來植物"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "復育要考慮在地環境與棲地需求，不能只計算樹的數量。",
+      "source": "G1",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q06",
+      "island": "island-02",
+      "prompt": "VEGRUN 的活動介紹連結來自哪個組織？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "綠色公益基金會"
+        },
+        {
+          "id": "o1",
+          "text": "虛構的島主銀行"
+        },
+        {
+          "id": "o2",
+          "text": "遊戲商人"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "VEGRUN 活動入口由綠色公益基金會提供。",
+      "source": "G3",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q07",
+      "island": "island-03",
+      "prompt": "活動碳盤查的入門觀察，可以先整理哪一組資料？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "交通、用電與餐飲"
+        },
+        {
+          "id": "o1",
+          "text": "島章、等級與背包"
+        },
+        {
+          "id": "o2",
+          "text": "角色帽子與服裝顏色"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "這是辨識排放來源的自編情境題，未將遊戲分數換算成減碳成果。",
+      "source": null,
+      "label": "自編練習題"
+    },
+    {
+      "id": "q08",
+      "island": "island-03",
+      "prompt": "步雲逵戶外課程紀錄適合延伸哪個學習主題？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "森林演替與生物多樣性"
+        },
+        {
+          "id": "o1",
+          "text": "遊戲虛擬貨幣投資"
+        },
+        {
+          "id": "o2",
+          "text": "海島房地產交易"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "戶外課程紀錄提到森林觀察與生物多樣性。",
+      "source": "L3",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q09",
+      "island": "island-03",
+      "prompt": "觀察棲地時，較合適的做法是？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "安靜觀察並記錄，不任意採集"
+        },
+        {
+          "id": "o1",
+          "text": "帶走所有看到的動物"
+        },
+        {
+          "id": "o2",
+          "text": "把陌生植物全部拔除"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "這是棲地觀察的自編練習，尊重環境並避免干擾生物。",
+      "source": null,
+      "label": "自編練習題"
+    },
+    {
+      "id": "q10",
+      "island": "island-04",
+      "prompt": "茶生態 APP 導覽與循環材料案例，主要參考哪類來源？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "佛光大學公開成果資料"
+        },
+        {
+          "id": "o1",
+          "text": "遊戲居民口述的傳說"
+        },
+        {
+          "id": "o2",
+          "text": "沒有出處的排行榜"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "來源卡連結校方 USR 成果，與遊戲情境分開呈現。",
+      "source": "D3",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q11",
+      "island": "island-04",
+      "prompt": "把農業副產物再利用，最貼近哪種思考？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "循環利用材料"
+        },
+        {
+          "id": "o1",
+          "text": "所有材料用完就丟"
+        },
+        {
+          "id": "o2",
+          "text": "只用新材料才是設計"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "利用原有副產物，提供材料循環的設計思考。",
+      "source": "D3",
+      "label": "自編練習題"
+    },
+    {
+      "id": "q12",
+      "island": "island-04",
+      "prompt": "設計地方導覽前，哪一步最合適？",
+      "options": [
+        {
+          "id": "o0",
+          "text": "先了解地方需求與場域故事"
+        },
+        {
+          "id": "o1",
+          "text": "先套用與地方無關的技術"
+        },
+        {
+          "id": "o2",
+          "text": "只決定遊戲獎勵"
+        }
+      ],
+      "answer": "o0",
+      "explanation": "這是以地方需求為起點的自編導覽設計練習。",
+      "source": "D2",
+      "label": "自編練習題"
+    }
+  ],
+  "residents": [
+    {
+      "id": "r00",
+      "island": "center",
+      "name": "Vinny",
+      "role": "旅程嚮導",
+      "dialogues": [
+        "從一念善意出發，走訪四座島，把永續帶回日常。",
+        "可以自由閱讀，也可以建立冒險者，收集四枚島章。",
+        "圖書館收錄案例來源；遊戲任務與獎勵屬示意，不代表真實捐助或減碳成果。"
+      ],
+      "npc": true,
+      "trade": "t00"
+    },
+    {
+      "id": "r01",
+      "island": "center",
+      "name": "小帆",
+      "role": "島上居民",
+      "dialogues": [
+        "從一念善意出發，走訪四座島，把永續帶回日常。",
+        "可以自由閱讀，也可以建立冒險者，收集四枚島章。",
+        "圖書館收錄案例來源；遊戲任務與獎勵屬示意，不代表真實捐助或減碳成果。"
+      ],
+      "npc": false,
+      "trade": "t01"
+    },
+    {
+      "id": "r10",
+      "island": "island-01",
+      "name": "心禾",
+      "role": "環境教育館員",
+      "dialogues": [
+        "從奉茶節水、低碳飲食與日常選擇，認識環保與心保。",
+        "先閱讀環境教育案例，再想一項今天就能開始的練習。",
+        "我的故事依案例改寫；我是原創遊戲居民。"
+      ],
+      "npc": true,
+      "trade": "t10"
+    },
+    {
+      "id": "r11",
+      "island": "island-01",
+      "name": "茶露",
+      "role": "島上居民",
+      "dialogues": [
+        "從奉茶節水、低碳飲食與日常選擇，認識環保與心保。",
+        "先閱讀環境教育案例，再想一項今天就能開始的練習。",
+        "我的故事依案例改寫；我是原創遊戲居民。"
+      ],
+      "npc": false,
+      "trade": "t11"
+    },
+    {
+      "id": "r20",
+      "island": "island-02",
+      "name": "森芽",
+      "role": "行動資料館員",
+      "dialogues": [
+        "這裡串起運動公益、森林復育與低碳飲食三條路。",
+        "了解原生樹種與適地適種，再到市集看看四項評鑑標準。",
+        "站內交換只是小遊戲，真實公益行動請參考原始活動來源。"
+      ],
+      "npc": true,
+      "trade": "t20"
+    },
+    {
+      "id": "r21",
+      "island": "island-02",
+      "name": "禾苗",
+      "role": "島上居民",
+      "dialogues": [
+        "這裡串起運動公益、森林復育與低碳飲食三條路。",
+        "了解原生樹種與適地適種，再到市集看看四項評鑑標準。",
+        "站內交換只是小遊戲，真實公益行動請參考原始活動來源。"
+      ],
+      "npc": false,
+      "trade": "t21"
+    },
+    {
+      "id": "r30",
+      "island": "island-03",
+      "name": "露葉",
+      "role": "森林觀察館員",
+      "dialogues": [
+        "看見森林的層次，也練習觀察棲地的細節。",
+        "活動交通、用電與餐飲，都可以列入排放來源的觀察。",
+        "步道與森林是教學示意，不代表實地位置或物種分布。"
+      ],
+      "npc": true,
+      "trade": "t30"
+    },
+    {
+      "id": "r31",
+      "island": "island-03",
+      "name": "林語",
+      "role": "島上居民",
+      "dialogues": [
+        "看見森林的層次，也練習觀察棲地的細節。",
+        "活動交通、用電與餐飲，都可以列入排放來源的觀察。",
+        "步道與森林是教學示意，不代表實地位置或物種分布。"
+      ],
+      "npc": false,
+      "trade": "t31"
+    },
+    {
+      "id": "r40",
+      "island": "island-04",
+      "name": "巧杉",
+      "role": "設計資料館員",
+      "dialogues": [
+        "設計可以從地方的生活與材料出發。",
+        "看看茶生態導覽與農業副產物再利用案例，再規劃自己的循環方案。",
+        "真實成果附原始來源，工坊與設計挑戰則是教學示意。"
+      ],
+      "npc": true,
+      "trade": "t40"
+    },
+    {
+      "id": "r41",
+      "island": "island-04",
+      "name": "木芽",
+      "role": "島上居民",
+      "dialogues": [
+        "設計可以從地方的生活與材料出發。",
+        "看看茶生態導覽與農業副產物再利用案例，再規劃自己的循環方案。",
+        "真實成果附原始來源，工坊與設計挑戰則是教學示意。"
+      ],
+      "npc": false,
+      "trade": "t41"
+    }
+  ],
+  "trades": [
+    {
+      "id": "t00",
+      "resident": "r00",
+      "give": "shell",
+      "take": "apple",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t01",
+      "resident": "r01",
+      "give": "apple",
+      "take": "flower",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t10",
+      "resident": "r10",
+      "give": "flower",
+      "take": "leaf",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t11",
+      "resident": "r11",
+      "give": "leaf",
+      "take": "postcard",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t20",
+      "resident": "r20",
+      "give": "shell",
+      "take": "flower",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t21",
+      "resident": "r21",
+      "give": "shell",
+      "take": "apple",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t30",
+      "resident": "r30",
+      "give": "apple",
+      "take": "flower",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t31",
+      "resident": "r31",
+      "give": "flower",
+      "take": "leaf",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t40",
+      "resident": "r40",
+      "give": "leaf",
+      "take": "postcard",
+      "cost": 1,
+      "quantity": 1
+    },
+    {
+      "id": "t41",
+      "resident": "r41",
+      "give": "shell",
+      "take": "flower",
+      "cost": 1,
+      "quantity": 1
+    }
+  ],
+  "items": {
+    "shell": {
+      "name": "貝殼",
+      "icon": "🐚"
+    },
+    "apple": {
+      "name": "果實",
+      "icon": "🍎"
+    },
+    "flower": {
+      "name": "小花",
+      "icon": "🌼"
+    },
+    "leaf": {
+      "name": "森林書籤",
+      "icon": "🍃"
+    },
+    "postcard": {
+      "name": "群島明信片",
+      "icon": "💌"
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Global Goals 繁體中文導覽",
+      "organization": "Global Goals 繁體中文導覽",
+      "url": "https://globalgoals.tw/",
+      "type": "目標導覽",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "提供17項永續發展目標的繁體中文導覽，可作為本站目標卡的延伸閱讀入口。",
+      "facts": [
+        "頁面列出目標1至17",
+        "介紹2015年聯合國通過2030永續發展議程"
+      ],
+      "reason": "robots 允許；頁尾條款連結 /terms 回應404；僅採目標編號等事實及自編解說，不使用站方圖像。",
+      "tags": [
+        "佛光永續島",
+        "出發之前"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "S2",
+      "title": "聯合國｜17 項永續發展目標",
+      "organization": "聯合國經濟及社會事務部",
+      "url": "https://sdgs.un.org/goals",
+      "type": "官方目標定義",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "聯合國永續發展目標頁提供17項目標，連結減貧、健康教育、平等、氣候與自然保護。",
+      "facts": [
+        "2030永續發展議程於2015年獲聯合國會員國採納",
+        "共有17項永續發展目標"
+      ],
+      "reason": "robots允許；已閱讀聯合國使用條款。本站僅用編號、事實性自編解說及來源連結，不複製原文或圖像。",
+      "tags": [
+        "佛光永續島",
+        "出發之前"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "S3",
+      "title": "聯合國｜SDG 圖示與傳播素材指引",
+      "organization": "聯合國",
+      "url": "https://www.un.org/sustainabledevelopment/news/communications-material/",
+      "type": "官方視覺使用指引",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "聯合國說明SDG圖示與色輪使用條件，非聯合國組織不得以圖示暗示官方背書。",
+      "facts": [
+        "附聯合國徽章的SDG標誌限聯合國體系使用",
+        "圖示不得暗示聯合國背書",
+        "募款或商業用途須事前書面許可"
+      ],
+      "reason": "robots允許；已閱讀聯合國條款與本頁使用指引。網站建議採文字編號標籤，避免使用官方圖像。",
+      "tags": [],
+      "kind": "guide"
+    },
+    {
+      "id": "F1",
+      "title": "佛陀紀念館｜環境教育課程",
+      "organization": "佛光山佛陀紀念館",
+      "url": "https://www.fgsbmc.org.tw/tw/activity.aspx?serno=273",
+      "type": "官方環境教育課程介紹",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "佛館環境教育課程結合環保與心靈環保、淨零綠色行動及奉茶節水，引導訪客思考日常實踐。",
+      "facts": [
+        "課程以故事及影片介紹環保觀念與心靈環保",
+        "課程包含環境氣候、綠色行動及奉茶節水",
+        "佛館於2024年通過環境教育設施場所認證"
+      ],
+      "reason": "robots網址回傳HTML轉址頁，未取得有效robots規則；公開課程頁可讀，頁尾保留版權。兩篇官方頁對認證日有4/23及4/29差異，僅使用2024年，不寫確切日期。",
+      "tags": [
+        "環保心保島",
+        "環境教育，從日常開始",
+        "今天的一項練習"
+      ],
+      "kind": "course"
+    },
+    {
+      "id": "F2",
+      "title": "第9屆國家環境教育獎揭曉！獲獎者個個都精彩！",
+      "organization": "環境部",
+      "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/2906",
+      "type": "政府新聞稿",
+      "year": 2024,
+      "date": "2024-06-26",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "環境部於2024年6月26日公布第9屆國家環境教育獎，佛光山寺獲團體組特優。",
+      "facts": [
+        "第9屆國家環境教育獎頒獎日為2024年6月26日",
+        "佛光山寺為團體組特優",
+        "案例以教遇、教育、教癒推動環境教育"
+      ],
+      "reason": "Python的本機憑證鏈驗證失敗；改用Windows原生憑證的Invoke-WebRequest正常取得robots及官方新聞頁，未停用TLS驗證。未下載附件PDF。",
+      "tags": [
+        "環保心保島",
+        "場館管理與環境教育"
+      ],
+      "kind": "news"
+    },
+    {
+      "id": "F3",
+      "title": "人間通訊社｜北六區福隆健走與淨灘",
+      "organization": "人間通訊社",
+      "url": "https://www.lnanews.com/news/168529",
+      "type": "新聞報導",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "blocked",
+      "summary": "此來源禁止自動抓取，未核對活動內容與數字。",
+      "facts": [],
+      "reason": "robots.txt 對 User-agent:* 設定 Disallow:/；未抓取文章。使用者提供的資料仍屬待確認，不當成此次已查證。",
+      "tags": [],
+      "kind": "pending"
+    },
+    {
+      "id": "G1",
+      "title": "綠色公益基金會｜森林復育與基地",
+      "organization": "綠色公益基金會",
+      "url": "https://ipuregreen.org/t-earth%E6%A3%AE%E6%9E%97%E5%BE%A9%E8%82%B2/",
+      "type": "基金會森林復育專案",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "基金會以T-EARTH森众行動推動森林復育；官網公布截至2026年7月已復育42公頃以上林地。",
+      "facts": [
+        "截至2026年7月已復育42公頃以上林地",
+        "數字為基金會計畫累計，不是單場活動成果",
+        "森林復育旨在恢復棲地並促進生物多樣性"
+      ],
+      "reason": "robots允許公開專案頁；已閱讀隱私政策，頁尾未取得有效獨立使用者條款連結。僅改寫事實並註明統計範圍。",
+      "tags": [
+        "綠色行動島",
+        "森林覺醒 × T-Earth"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "G2",
+      "title": "綠色公益基金會｜蔬食 A 計畫",
+      "organization": "綠色公益基金會",
+      "url": "https://ipuregreen.org/vege-plan/",
+      "type": "低碳飲食倡議",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "蔬食A計劃提供從日常飲食參與低碳生活的倡議入口。",
+      "facts": [
+        "基金會官網設有蔬食A計劃",
+        "官網介紹透過多吃蔬食參與低碳飲食行動"
+      ],
+      "reason": "robots允許；已閱讀基金會隱私政策。只保留倡議內容，不引用頁面持續變動的計數。",
+      "tags": [],
+      "kind": "guide"
+    },
+    {
+      "id": "G3",
+      "title": "綠色公益基金會｜VEGRUN 活動網站",
+      "organization": "綠色公益基金會",
+      "url": "https://ipuregreen.org/vegrun/",
+      "type": "公益路跑活動網站",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "VEGRUN活動入口結合路跑、蔬食及低碳飲食倡議，可作為海岸跑道主題的延伸閱讀。",
+      "facts": [
+        "活動網站主題為VEGRUN全球復蔬線上路跑",
+        "頁面以低碳飲食與環保永續為倡議",
+        "可讀頁面含2024活動資訊，不當成2026場次紀錄"
+      ],
+      "reason": "robots允許；頁面活動規則包含肖像與里程畫面條款，只採活動名稱與倡議方向，不下載媒體、不推定2026活動內容。",
+      "tags": [
+        "綠色行動島",
+        "VEGRUN 復蔬公益路跑"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "G4",
+      "title": "人間通訊社｜台北道場成美左岸場 VEGRUN",
+      "organization": "人間通訊社",
+      "url": "https://www.lnanews.com/news/2/180377",
+      "type": "新聞報導",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "blocked",
+      "summary": "此來源禁止自動抓取，未核對成美左岸場的人次、白米及民生物資數字。",
+      "facts": [],
+      "reason": "robots.txt 對 User-agent:* 設定 Disallow:/；未抓取文章。不要以已查證口吻使用近1200人、7200公斤等使用者文件中的數字。",
+      "tags": [],
+      "kind": "pending"
+    },
+    {
+      "id": "G5",
+      "title": "化荒地為殿堂 妙法寺促進森林覺醒",
+      "organization": "國際佛光會中華總會",
+      "url": "https://www.blia.org.tw/20260426-01/",
+      "type": "官方活動報導",
+      "year": 2026,
+      "date": "2026-04-26",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "2026年4月26日妙法寺森林覺醒活動，近2000人種下近2000棵樹苗，並清除小花蔓澤蘭。",
+      "facts": [
+        "活動日2026年4月26日，地點為台中大甲佛光山妙法寺",
+        "近2000人、近2000棵樹苗皆為單場活動規模",
+        "活動包含清除小花蔓澤蘭",
+        "森林復育強調田野調查與適地適種"
+      ],
+      "reason": "robots允許公開文章；頁尾保留版權，未見獨立條款入口。原文另有50公頃口述累計數字，與G1範圍及表述不同，本站不併用該數字。",
+      "tags": [
+        "綠色行動島",
+        "森林覺醒 × T-Earth"
+      ],
+      "kind": "news"
+    },
+    {
+      "id": "G6",
+      "title": "人間通訊社｜2025 世界地球日森林覺醒",
+      "organization": "人間通訊社",
+      "url": "https://www.lnanews.com/news/5/168075",
+      "type": "新聞報導",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "blocked",
+      "summary": "此來源禁止自動抓取，未核對2025年活動內容。",
+      "facts": [],
+      "reason": "robots.txt 對 User-agent:* 設定 Disallow:/；未抓取文章。",
+      "tags": [],
+      "kind": "pending"
+    },
+    {
+      "id": "G7",
+      "title": "《綠・蔬食評鑑指南》的評級制度",
+      "organization": "綠・蔬食評鑑指南",
+      "url": "https://ipuregreen.org/veg/?page_id=210",
+      "type": "公開評鑑標準",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "指南公開四項評審標準：料理、空間、服務及低碳飲食，可用於自編情境題。",
+      "facts": [
+        "四項評審標準為料理、空間、服務及低碳飲食"
+      ],
+      "reason": "已檢查 robots.txt 與可見條款或頁尾版權；僅保留自行改寫的事實，不轉載文章、圖片或 PDF。",
+      "tags": [
+        "綠色行動島",
+        "綠・蔬食評鑑指南"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "G8",
+      "title": "綠・蔬食評鑑指南｜蔬食評級餐廳",
+      "organization": "綠・蔬食評鑑指南",
+      "url": "https://ipuregreen.org/veg/?page_id=4510",
+      "type": "餐廳名錄",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "指南提供蔬食評級餐廳名錄入口；本站市集攤位採遊戲示意，不代替正式評級結果。",
+      "facts": [
+        "公開頁面標題為蔬食評級餐廳"
+      ],
+      "reason": "robots允許；名錄頁可讀，但未逐家核對動態餐廳及星等，因此只提供原站名錄入口，不建立本站星等清單。",
+      "tags": [
+        "綠色行動島",
+        "綠・蔬食評鑑指南"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "L1",
+      "title": "國際佛光會｜SDGs 社會影響力專刊，第 48 頁",
+      "organization": "國際佛光會",
+      "url": "https://fliphtml5.com/frwbc/uupf/48/",
+      "type": "SDGs社會影響力專刊",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "blocked",
+      "summary": "專刊頁面回應403，本次未能讀取第48頁正文。",
+      "facts": [],
+      "reason": "首次請求第48頁回應HTTP403，依規範停止該站，不繞過存取限制。教材內容僅由使用者文件描述，尚未直接查證。",
+      "tags": [
+        "永續學習島",
+        "自然永續與學習路徑"
+      ],
+      "kind": "pending"
+    },
+    {
+      "id": "L2",
+      "title": "國際佛光會｜SDGs 社會影響力專刊，第 99 頁",
+      "organization": "國際佛光會",
+      "url": "https://fliphtml5.com/frwbc/uupf/99/",
+      "type": "SDGs社會影響力專刊",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "blocked",
+      "summary": "因同站回應403而停止查詢，第99頁三大職能學程正文未經本次查證。",
+      "facts": [],
+      "reason": "同站第48頁HTTP403後停止請求；未再抓第99頁。不以本次已查證口吻介紹iPAS等職能路徑。",
+      "tags": [
+        "永續學習島",
+        "自然永續與學習路徑"
+      ],
+      "kind": "pending"
+    },
+    {
+      "id": "L3",
+      "title": "佛大步雲逵化身森林教室 近70名學員實地探索森林復育與生物多樣性",
+      "organization": "大學問（佛光大學提供課程紀錄）",
+      "url": "https://www.unews.com.tw/News/Info/11753",
+      "type": "課程新聞報導",
+      "year": 2026,
+      "date": "2026-11-03",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "2026年11月3日，近70名學員在步雲逵參與森林復育與生物多樣性觀察，連結森林演替及棲地保育。",
+      "facts": [
+        "活動日2026年11月3日；報導日2026年11月23日",
+        "近70名學員參與",
+        "佛光永續學院自然永續培訓與佛大碩士班課程合作",
+        "課程包含螢火蟲棲地觀察與森林演替"
+      ],
+      "reason": "robots回應404，公開頁可讀；已閱讀服務條款，條款要求原文引用轉載須事先書面同意。本站不轉載原文，只保留自行改寫的活動事實及來源連結。",
+      "tags": [
+        "永續學習島",
+        "步雲逵森林觀察"
+      ],
+      "kind": "course"
+    },
+    {
+      "id": "D1",
+      "title": "佛光大學應用科技與設計學院",
+      "organization": "佛光大學應用科技與設計學院",
+      "url": "https://tech.fgu.edu.tw/",
+      "type": "學院官網",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "學院官方網站提供組織資訊，可作為科技設計島的組織介紹入口。",
+      "facts": [
+        "官方頁面名稱為應用科技與設計學院"
+      ],
+      "reason": "robots未啟用禁止爬取規則；公開首頁可讀，未見明確條款入口。不蒐集教職員個人聯絡資料。",
+      "tags": [
+        "科技設計島",
+        "未來設計與地方實踐"
+      ],
+      "kind": "guide"
+    },
+    {
+      "id": "D2",
+      "title": "未來設計課程大綱",
+      "organization": "佛光大學",
+      "url": "https://selcourse2.fgu.edu.tw/teacher/teacher_002_005.aspx?courseid_web=4000029350",
+      "type": "課程大綱",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "「未來設計」課綱列示SDG11永續城鄉，並包含跨域團隊設計與成果發表。",
+      "facts": [
+        "課程名稱為未來設計",
+        "課綱列示SDG11永續城鄉",
+        "課綱亦列SDG3與SDG16",
+        "期末專題為跨域團隊提出未來設計解決方案"
+      ],
+      "reason": "robots回應404；使用者給定的公開課綱可讀，未見條款入口。未將學期碼推定為出版年份。",
+      "tags": [
+        "科技設計島",
+        "未來設計與地方實踐",
+        "設計一條地方導覽路線"
+      ],
+      "kind": "course"
+    },
+    {
+      "id": "D3",
+      "title": "佛光大學參與USR EXPO展 兩大計畫展現地方創生與永續新風貌",
+      "organization": "佛光大學",
+      "url": "https://website.fgu.edu.tw/zh_tw/announcement/fgu/USR-EXPO-9410577",
+      "type": "校方USR成果報導",
+      "year": 2025,
+      "date": "2025-09-15",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "校方2025年USR EXPO報導介紹宜蘭淺山產業共培計畫、茶生態APP導覽與農業廢棄物再製線香。",
+      "facts": [
+        "報導日2025年9月15日，非2026年",
+        "2025 USR Expo於9月12至13日舉辦",
+        "成果包括茶生態APP導覽系統",
+        "成果包括以農業廢棄物再製的紅茶柚花線香",
+        "宜蘭淺山產業計畫由多院系師生共同組成"
+      ],
+      "reason": "已檢查 robots.txt 與可見條款或頁尾版權；僅保留自行改寫的事實，不轉載文章、圖片或 PDF。",
+      "tags": [
+        "科技設計島",
+        "茶生態與循環材料",
+        "設計一條地方導覽路線"
+      ],
+      "kind": "news"
+    },
+    {
+      "id": "D4",
+      "title": "佛光大學參與「跨雪隧USR聯盟」成果發表 展現深耕宜蘭、跨域共學的永續實踐力",
+      "organization": "佛光大學建築環境設計學士學位學程",
+      "url": "https://arch.fgu.edu.tw/zh_tw/mediacoverage/%E4%BD%9B%E5%85%89%E5%A4%A7%E5%AD%B8%E5%8F%83%E8%88%87-%E8%B7%A8%E9%9B%AA%E9%9A%A7-USR-%E8%81%AF%E7%9B%9F-%E6%88%90%E6%9E%9C%E7%99%BC%E8%A1%A8-%E5%B1%95%E7%8F%BE%E6%B7%B1%E8%80%95%E5%AE%9C%E8%98%AD-%E8%B7%A8%E5%9F%9F%E5%85%B1%E5%AD%B8%E7%9A%84%E6%B0%B8%E7%BA%8C%E5%AF%A6%E8%B8%90%E5%8A%9B-40503966",
+      "type": "校方USR成果報導",
+      "year": 2025,
+      "date": "2025-12-17",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "2025年跨雪隧USR成果報導呈現宜蘭淺山產業跨域共培及紅茶柚花線香等循環永續成果。",
+      "facts": [
+        "報導日2025年12月17日，非2026年",
+        "宜蘭淺山產業生態永續發展跨領域人才共培為跨域團隊計畫",
+        "參與團隊包括應用科技與設計學院及多個系所",
+        "紅茶柚花線香以農業廢棄物再製"
+      ],
+      "reason": "robots未啟用禁止爬取規則；公開文章可讀，頁尾載有版權與使用規則提示。只存自行改寫事實，不下載圖片或轉貼文章。",
+      "tags": [
+        "科技設計島",
+        "茶生態與循環材料"
+      ],
+      "kind": "news"
+    },
+    {
+      "id": "F4",
+      "title": "佛光山推動環教有成 獲國教獎特優殊榮",
+      "organization": "佛光山佛陀紀念館",
+      "url": "https://www.fgsbmc.org.tw/tw/news.aspx?serno=+757",
+      "type": "官方環教及能源管理報導",
+      "year": 2024,
+      "date": "2024-06-26",
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "佛館2024年報導記載佛光山寺獲環教獎，並說明ISO50001能源管理與2023年4月取得BSI碳盤查聲明書。",
+      "facts": [
+        "報導日2024年6月26日",
+        "佛光山寺獲第9屆國家環境教育獎團體組特優",
+        "報導記載佛館自2014年起持續通過ISO50001認證",
+        "報導記載2023年4月獲BSI碳盤查聲明書認證"
+      ],
+      "reason": "robots網址未提供有效純文字規則；公開官方新聞可讀，頁尾保留版權。只改寫已報導的歷史事實，不宣稱認證效期延續至2026年。",
+      "tags": [
+        "環保心保島",
+        "場館管理與環境教育"
+      ],
+      "kind": "news"
+    },
+    {
+      "id": "W2",
+      "title": "佛光山全球資訊網",
+      "organization": "佛光山",
+      "url": "https://www.fgs.org.tw/",
+      "type": "組織官網",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "佛光山全球資訊網為環保心保島的組織來源入口。",
+      "facts": [
+        "公開網站名稱為佛光山全球資訊網"
+      ],
+      "reason": "robots僅禁止部分動態子路徑與管理目錄，首頁允許；頁尾版權聲明已閱。不轉載原文及圖片。",
+      "tags": [],
+      "kind": "guide"
+    },
+    {
+      "id": "W3",
+      "title": "綠色公益基金會",
+      "organization": "綠色公益基金會",
+      "url": "https://ipuregreen.org/",
+      "type": "組織官網",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "基金會官網介紹森林復育、低碳飲食及公眾參與行動，供綠色行動島延伸閱讀。",
+      "facts": [
+        "首頁介紹T-Earth森林復育與低碳飲食倡議"
+      ],
+      "reason": "robots允許首頁；已閱讀隱私政策，頁尾使用者條款未取得有效連結。僅採事實性改寫。",
+      "tags": [],
+      "kind": "guide"
+    },
+    {
+      "id": "W4",
+      "title": "佛光永續學院 [Demo]",
+      "organization": "佛光永續學院示範平台",
+      "url": "https://sdgs-action-platform-demo.vercel.app/",
+      "type": "教學示範網站",
+      "year": null,
+      "date": null,
+      "checkedAt": "2026-11-29",
+      "status": "verified",
+      "summary": "示範平台提供SDGs遊戲、活動碳盤查與自然永續教學入口，網站明示Demo。",
+      "facts": [
+        "頁面標題明示佛光永續學院 [Demo]",
+        "公開頁面有SDGs配對及碳盤查教學入口"
+      ],
+      "reason": "robots回應404；僅讀公開首頁，不登入、不讀後台。此為Demo，不當成正式課程認證或實際成果的證據。",
+      "tags": [],
+      "kind": "guide"
+    }
+  ],
+  "rpgRules": {
+    "firstVisit": 5,
+    "firstCorrect": 10,
+    "repeatCorrect": 2,
+    "firstClear": 10,
+    "passPerIsland": "2/3",
+    "centerUnlockStamps": 2,
+    "firstTrade": 2,
+    "levels": [
+      0,
+      30,
+      80,
+      150,
+      250
+    ]
+  },
+  "cities": [
+    {
+      "name": "臺北市",
+      "latitude": 25.0375,
+      "longitude": 121.5637
+    },
+    {
+      "name": "新北市",
+      "latitude": 25.012,
+      "longitude": 121.4657
+    },
+    {
+      "name": "基隆市",
+      "latitude": 25.1276,
+      "longitude": 121.7392
+    },
+    {
+      "name": "桃園市",
+      "latitude": 24.9936,
+      "longitude": 121.301
+    },
+    {
+      "name": "新竹市",
+      "latitude": 24.8039,
+      "longitude": 120.9647
+    },
+    {
+      "name": "新竹縣",
+      "latitude": 24.827,
+      "longitude": 121.013
+    },
+    {
+      "name": "苗栗縣",
+      "latitude": 24.5602,
+      "longitude": 120.8214
+    },
+    {
+      "name": "臺中市",
+      "latitude": 24.1477,
+      "longitude": 120.6736
+    },
+    {
+      "name": "彰化縣",
+      "latitude": 24.0752,
+      "longitude": 120.544
+    },
+    {
+      "name": "南投縣",
+      "latitude": 23.9096,
+      "longitude": 120.6842
+    },
+    {
+      "name": "雲林縣",
+      "latitude": 23.7092,
+      "longitude": 120.4313
+    },
+    {
+      "name": "嘉義市",
+      "latitude": 23.4801,
+      "longitude": 120.4491
+    },
+    {
+      "name": "嘉義縣",
+      "latitude": 23.4589,
+      "longitude": 120.293
+    },
+    {
+      "name": "臺南市",
+      "latitude": 22.9997,
+      "longitude": 120.227
+    },
+    {
+      "name": "高雄市",
+      "latitude": 22.6273,
+      "longitude": 120.3014
+    },
+    {
+      "name": "屏東縣",
+      "latitude": 22.669,
+      "longitude": 120.4862
+    },
+    {
+      "name": "宜蘭縣",
+      "latitude": 24.757,
+      "longitude": 121.7533
+    },
+    {
+      "name": "花蓮縣",
+      "latitude": 23.9872,
+      "longitude": 121.6016
+    },
+    {
+      "name": "臺東縣",
+      "latitude": 22.7583,
+      "longitude": 121.1444
+    },
+    {
+      "name": "澎湖縣",
+      "latitude": 23.5711,
+      "longitude": 119.5793
+    },
+    {
+      "name": "金門縣",
+      "latitude": 24.4321,
+      "longitude": 118.3171
+    },
+    {
+      "name": "連江縣",
+      "latitude": 26.1605,
+      "longitude": 119.9516
+    }
+  ],
+  "animals": [
+    {
+      "id": "squirrel",
+      "icon": "🐿️",
+      "name": "松鼠",
+      "where": "land",
+      "dialogue": "我是松鼠，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "rabbit",
+      "icon": "🐰",
+      "name": "兔子",
+      "where": "land",
+      "dialogue": "我是兔子，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "dog",
+      "icon": "🐶",
+      "name": "小狗",
+      "where": "land",
+      "dialogue": "我是小狗，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "deer",
+      "icon": "🦌",
+      "name": "小鹿",
+      "where": "land",
+      "dialogue": "我是小鹿，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "sheep",
+      "icon": "🐑",
+      "name": "綿羊",
+      "where": "land",
+      "dialogue": "我是綿羊，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "butterfly",
+      "icon": "🦋",
+      "name": "蝴蝶",
+      "where": "air",
+      "dialogue": "我是蝴蝶，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "dolphin",
+      "icon": "🐬",
+      "name": "海豚",
+      "where": "sea",
+      "dialogue": "我是海豚，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "whale",
+      "icon": "🐋",
+      "name": "鯨魚",
+      "where": "sea",
+      "dialogue": "我是鯨魚，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "seagull",
+      "icon": "🕊️",
+      "name": "海鷗",
+      "where": "air",
+      "dialogue": "我是海鷗，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "owl",
+      "icon": "🦉",
+      "name": "貓頭鷹",
+      "where": "air",
+      "dialogue": "我是貓頭鷹，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    },
+    {
+      "id": "turtle",
+      "icon": "🐢",
+      "name": "海龜",
+      "where": "sea",
+      "dialogue": "我是海龜，這裡的動物與分布是遊戲示意，請一起珍惜棲地。"
+    }
+  ],
+  "guestbook": "https://script.google.com/macros/s/AKfycbyYcKDXebLo_jhQxBmWEwvZiXXwOgzJ6YhHqZx_sFzjTCRQE7apVro1jY8T-ojlSquE9g/exec",
+  "checkedAt": "2026-11-29",
+  "notice": "本站為非官方整理，正確資訊以原網站為準。場景、角色、任務與遊戲獎勵屬示意；站內體驗不代表實際捐助或減碳成果。"
+}

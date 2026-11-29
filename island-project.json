@@ -1,0 +1,493 @@
+{
+  "generator": {
+    "name": "造島工坊 IsleForge",
+    "version": 1,
+    "createdAt": "2026-11-29"
+  },
+  "site": {
+    "title": "佛光永續島",
+    "slug": "sdgs-sustainability-island",
+    "tagline": "佛光永續島 匯聚 佛光山 × 綠色公益基金會 × 佛光永續學院 × 佛光大學應用科技與設計學院 四個組織的 SDGs 行動，讓你即時掌握動態、互動探索永續實踐。",
+    "author": "",
+    "audience": "一般大眾",
+    "language": "zh-TW",
+    "mascot": {
+      "name": "Vinny",
+      "description": "3D Q 版長髮女孩，笑容開朗，戴著金蓮徽章編織帽，身穿紅白 BLIA 上衣、白褲白鞋，右手比出圓圈手勢，掛著印有金色和平鴿的紅提袋。"
+    }
+  },
+  "islandType": {
+    "id": "literature",
+    "name": "文獻知識島",
+    "description": "一個主題一座島、一篇文獻一棟房子：只放書目、你的筆記和連結，把文獻回顧變成可以逛的知識城市。"
+  },
+  "centerIsland": {
+    "name": "佛光永續島",
+    "role": "中央圖書館",
+    "description": "中央圖書館：全部文獻的總目錄（可依作者、年份、標籤搜尋）、主題樹與引用格式匯出。"
+  },
+  "extraLabel": "DOI 或文獻清單",
+  "islands": [
+    {
+      "order": 1,
+      "id": "island-01",
+      "name": "環保心保島",
+      "group": "環境教育與綠色生活",
+      "intro": "認識佛光山如何把「環保與心保」融入環境教育、低碳生活與場館管理。",
+      "points": [
+        "佛陀紀念館的環境教育帶入低碳蔬食與奉茶節水等生活議題（SDG 4、12）",
+        "佛光山寺於 2024 年獲第 9 屆國家環境教育獎團體組特優（SDG 4）",
+        "佛陀紀念館導入 ISO 50001 能源管理，並於 2023 年取得碳盤查聲明書（SDG 13）"
+      ],
+      "extra": "主連結｜佛陀紀念館｜佛光山寺獲國家環教獎特優\n佛陀紀念館｜環境教育課程\nhttps://www.fgsbmc.org.tw/tw/activity.aspx?serno=273\n環境部｜第 9 屆國家環境教育獎獲獎事蹟\nhttps://eeis.moenv.gov.tw/EEAWARD/image/9th_case/團體組/佛光山寺優良事蹟.pdf",
+      "link": "https://www.fgsbmc.org.tw/tw/news.aspx?serno=+757",
+      "material": "",
+      "materials": []
+    },
+    {
+      "order": 2,
+      "id": "island-02",
+      "name": "綠色行動島",
+      "group": "森林復育與低碳飲食",
+      "intro": "跟著綠色公益基金會認識森林復育與低碳飲食，找到自己能參與的行動。",
+      "points": [
+        "T-Earth 森众行動在高雄大樹、花蓮玉里等地推動林地復育，基金會公布截至 2026 年 7 月復育逾 42 公頃（SDG 13、15）",
+        "蔬食 A 計畫號召民眾從日常餐食響應低碳飲食（SDG 12）",
+        "VEGRUN 全球復蔬公益路跑結合運動、蔬食倡議與公益參與（SDG 3、12）"
+      ],
+      "extra": "主連結｜綠色公益基金會｜T-Earth 森林復育與基地\n綠色公益基金會｜蔬食 A 計畫\nhttps://ipuregreen.org/vege-plan/\n綠色公益基金會｜VEGRUN 活動網站\nhttps://ipuregreen.org/vegrun/",
+      "link": "https://ipuregreen.org/t-earth%E6%A3%AE%E6%9E%97%E5%BE%A9%E8%82%B2/",
+      "material": "",
+      "materials": []
+    },
+    {
+      "order": 3,
+      "id": "island-03",
+      "name": "永續學習島",
+      "group": "人才培育與生態踏查",
+      "intro": "跟著佛光永續學院從碳盤查學到生態踏查，把永續知識帶回日常與社區。",
+      "points": [
+        "自然永續專員學程面向分會與義工，學習活動碳盤查與永續活動規劃（SDG 4、13）",
+        "另規劃 iPAS 淨零碳規劃管理師與自然永續師兩個方向，涵蓋碳足跡、自然解方與社區參與（SDG 4、13、15）",
+        "2026 年 11 月與佛光大學應用科技與設計學院碩士班合作，帶近 70 名學員到步雲逵觀察森林演替與生物多樣性（SDG 4、15）"
+      ],
+      "extra": "主連結｜國際佛光會｜SDGs 社會影響力專刊，頁 99 三大職能學程\n大學問｜佛光大學提供的步雲逵戶外課程紀錄\nhttps://www.unews.com.tw/News/Info/11753",
+      "link": "https://fliphtml5.com/frwbc/uupf/99/",
+      "material": "",
+      "materials": []
+    },
+    {
+      "order": 4,
+      "id": "island-04",
+      "name": "科技設計島",
+      "group": "跨域設計與地方永續",
+      "intro": "走進佛光大學應用科技與設計學院，看師生如何用設計、數位工具和地方合作實踐永續。",
+      "points": [
+        "院級選修「未來設計」將永續城鄉與在地實踐納入課程（SDG 11，課綱列示）",
+        "學院參與跨系所的宜蘭淺山產業人才共培計畫，與在地農友合作，展出茶生態 APP 與以農業廢棄物再製的紅茶柚花線香（SDG 4、12、17）",
+        "碩士班「健康一體與永續治理」課程與佛光永續學院合作，將棲地保育議題帶入校園森林踏查（SDG 4、15）"
+      ],
+      "extra": "主連結｜佛光大學｜未來設計課程大綱\n佛光大學｜USR EXPO 地方創生與永續成果\nhttps://website.fgu.edu.tw/zh_tw/announcement/fgu/佛光大學參與USR-EXPO展　兩大計畫展現地方創生與永續新風貌-9410577\n大學問｜佛光大學提供的步雲逵戶外課程紀錄\nhttps://www.unews.com.tw/News/Info/11753",
+      "link": "https://selcourse2.fgu.edu.tw/teacher/teacher_002_005.aspx?courseid_web=4000029350",
+      "material": "",
+      "materials": []
+    }
+  ],
+  "theme": {
+    "style": "海洋清涼",
+    "font": "圓體",
+    "primary": "#3f7d3a",
+    "accent": "#e3a33b",
+    "backgrounds": [
+      {
+        "name": "森林",
+        "background": "#eef3e6",
+        "default": true
+      },
+      {
+        "name": "苔原",
+        "background": "#dfe8d3",
+        "default": false
+      },
+      {
+        "name": "深林",
+        "background": "#1b2a20",
+        "default": false
+      }
+    ],
+    "autoByTime": {
+      "enabled": true,
+      "day": "森林",
+      "dusk": "苔原",
+      "night": "深林",
+      "spec": "references/theme.md"
+    }
+  },
+  "features": [
+    {
+      "id": "search",
+      "name": "搜尋",
+      "description": "用關鍵字找島嶼與內容"
+    },
+    {
+      "id": "list",
+      "name": "地點清單",
+      "description": "不用 3D 也能讀完所有內容"
+    },
+    {
+      "id": "progress",
+      "name": "探索進度",
+      "description": "記錄看過哪些島（存在瀏覽器）"
+    },
+    {
+      "id": "guidedTour",
+      "name": "自動導覽路線",
+      "description": "按「開始導覽」鏡頭依序飛到每座島並跳出介紹卡，可暫停、上一站、下一站"
+    },
+    {
+      "id": "walkMode",
+      "name": "地面漫遊",
+      "description": "切到第一人稱走在島上與橋上，WASD／方向鍵或畫面方向鍵移動，拖曳環顧"
+    },
+    {
+      "id": "quiz",
+      "name": "小測驗",
+      "description": "每座島或中央島的測驗題"
+    },
+    {
+      "id": "certificate",
+      "name": "完成證書",
+      "description": "全部完成後可下載或列印"
+    },
+    {
+      "id": "saveCode",
+      "name": "接關碼",
+      "description": "換電腦或手機時，用一串代碼接著玩"
+    },
+    {
+      "id": "people",
+      "name": "小人物散步",
+      "description": "島上有小人物沿著道路走動，增加生活感"
+    },
+    {
+      "id": "npcTalk",
+      "name": "居民對話與交易",
+      "description": "點居民會停下來揮手聊天，可以用撿到的東西跟居民交換"
+    },
+    {
+      "id": "skyLife",
+      "name": "天空與海的動態",
+      "description": "雲朵飄移、鳥群飛過、帆船繞島、海浪起伏"
+    },
+    {
+      "id": "dayNight",
+      "name": "晝夜切換",
+      "description": "白天、黃昏、夜晚光線"
+    },
+    {
+      "id": "nightLights",
+      "name": "夜晚燈光",
+      "description": "天黑後路燈、窗戶、市集燈亮起，還有螢火蟲"
+    },
+    {
+      "id": "clock",
+      "name": "即時時鐘",
+      "description": "顯示目前時間與天色"
+    },
+    {
+      "id": "collection",
+      "name": "收集圖鑑",
+      "description": "已收集／未收集卡片"
+    },
+    {
+      "id": "music",
+      "name": "背景音樂",
+      "description": "使用者按下才播放，可關閉"
+    },
+    {
+      "id": "share",
+      "name": "分享卡片",
+      "description": "產生分享用的截圖或連結"
+    },
+    {
+      "id": "guide",
+      "name": "小嚮導問答",
+      "description": "從網站內容找答案並附出處，不需 API 金鑰"
+    },
+    {
+      "id": "reducedMotion",
+      "name": "減少動態",
+      "description": "暫停動畫，保護容易暈眩的人"
+    },
+    {
+      "id": "styleSwitch",
+      "name": "訪客切換畫風",
+      "description": "訪客可即時切換 4～6 種畫風（黏土、方塊、白模、藍圖…），島的形狀不變"
+    },
+    {
+      "id": "realPlace",
+      "name": "示意地圖對照",
+      "description": "經使用者同意，無實地地圖時採五島原創示意配置、羅盤與示意配置圖，不宣稱實地重建"
+    },
+    {
+      "id": "weatherBoard",
+      "name": "天氣看板小島",
+      "description": "島上立一面大看板，顯示即時天氣與五天預報（Open-Meteo 開放資料，免金鑰），點看板可放大、切換 22 縣市"
+    },
+    {
+      "id": "meteorShower",
+      "name": "流星雨",
+      "description": "夜晚不定時劃過流星，偶爾來一陣流星雨，可以按「🌠 許願」叫出一陣"
+    },
+    {
+      "id": "seaGuide",
+      "name": "海龜接駁嚮導",
+      "description": "一隻大海龜沿著群島游動，背上載著小人物，靠岸時會把人接到下一座島"
+    },
+    {
+      "id": "paletteDeck",
+      "name": "訪客配色面板",
+      "description": "訪客可以從 24 組亮暗配色裡選自己喜歡的，選擇會記住；島的形狀不變"
+    },
+    {
+      "id": "guestbook",
+      "name": "訪客留名",
+      "description": "訪客可以在島上留下暱稱和一句話，大家都看得到；留名存在你的 Google 試算表"
+    },
+    {
+      "id": "visitCounter",
+      "name": "訪客計數器",
+      "description": "畫面角落顯示累計多少人次來過、今天幾人；是真實數字，同一台裝置一天只算一次，連不上就不顯示"
+    }
+  ],
+  "rpgMode": {
+    "enabled": true,
+    "spec": "references/rpg-mode.md",
+    "npcRole": "圖書館員",
+    "challenge": "案例三題：來源機構、內容重點、實踐方式（自編練習題）",
+    "rules": {
+      "firstVisit": 5,
+      "firstCorrect": 10,
+      "repeatCorrect": 2,
+      "firstClear": 10,
+      "passPerIsland": "2/3",
+      "centerUnlockStamps": 2
+    },
+    "saveEvents": [
+      "answers",
+      "firstTrades"
+    ]
+  },
+  "livingWorld": {
+    "enabled": true,
+    "spec": "references/living-world.md",
+    "residentsPerIsland": 2,
+    "trade": true,
+    "dayNight": [
+      "day",
+      "dusk",
+      "night",
+      "auto",
+      "realtime"
+    ],
+    "sky": [
+      "clouds",
+      "birds",
+      "boats"
+    ],
+    "nightLights": true
+  },
+  "look": {
+    "spec": "references/look-and-feel.md",
+    "shape": {
+      "id": "jungle",
+      "name": "熱帶雨林"
+    },
+    "detail": {
+      "level": 4,
+      "name": "極致",
+      "requirement": "在精緻之上：每島至少 1 個會動的小機關（風車、水車、旗子、噴泉）、地面有色塊拼貼與陰影細節、島底岩層分層；需提供「低畫質」切換並在手機自動降級"
+    },
+    "animals": [
+      {
+        "id": "squirrel",
+        "icon": "🐿️",
+        "name": "松鼠",
+        "where": "land"
+      },
+      {
+        "id": "rabbit",
+        "icon": "🐰",
+        "name": "兔子",
+        "where": "land"
+      },
+      {
+        "id": "dog",
+        "icon": "🐶",
+        "name": "小狗",
+        "where": "land"
+      },
+      {
+        "id": "deer",
+        "icon": "🦌",
+        "name": "小鹿",
+        "where": "land"
+      },
+      {
+        "id": "sheep",
+        "icon": "🐑",
+        "name": "綿羊",
+        "where": "land"
+      },
+      {
+        "id": "butterfly",
+        "icon": "🦋",
+        "name": "蝴蝶",
+        "where": "air"
+      },
+      {
+        "id": "dolphin",
+        "icon": "🐬",
+        "name": "海豚",
+        "where": "sea"
+      },
+      {
+        "id": "whale",
+        "icon": "🐋",
+        "name": "鯨魚",
+        "where": "sea"
+      },
+      {
+        "id": "seagull",
+        "icon": "🕊️",
+        "name": "海鷗",
+        "where": "air"
+      },
+      {
+        "id": "owl",
+        "icon": "🦉",
+        "name": "貓頭鷹",
+        "where": "air"
+      },
+      {
+        "id": "turtle",
+        "icon": "🐢",
+        "name": "海龜",
+        "where": "sea"
+      }
+    ],
+    "extras": [
+      {
+        "id": "flowers",
+        "name": "花田"
+      },
+      {
+        "id": "windmill",
+        "name": "風車"
+      },
+      {
+        "id": "waterfall",
+        "name": "瀑布"
+      },
+      {
+        "id": "balloon",
+        "name": "熱氣球"
+      },
+      {
+        "id": "bunting",
+        "name": "彩旗串"
+      },
+      {
+        "id": "fountain",
+        "name": "噴泉廣場"
+      },
+      {
+        "id": "lighthouse",
+        "name": "燈塔"
+      },
+      {
+        "id": "ferris",
+        "name": "摩天輪"
+      },
+      {
+        "id": "sakura",
+        "name": "櫻花樹"
+      },
+      {
+        "id": "treehouse",
+        "name": "樹屋"
+      },
+      {
+        "id": "rainbow",
+        "name": "彩虹"
+      },
+      {
+        "id": "kites",
+        "name": "風箏"
+      }
+    ],
+    "cinema": {
+      "id": "crane",
+      "name": "升降搖臂",
+      "requirement": "開場 3～4 秒：鏡頭從海面高度（俯角 5 度內）看著中央島地標，沿垂直弧線升高並拉遠到預設視角；點島時先降低高度、平移到島前再升起一點"
+    }
+  },
+  "guestbook": {
+    "enabled": true,
+    "spec": "references/guestbook.md",
+    "style": "lantern",
+    "styleName": "許願燈籠",
+    "review": true,
+    "message": true,
+    "backend": "gas",
+    "gasUrl": "https://script.google.com/macros/s/AKfycbyYcKDXebLo_jhQxBmWEwvZiXXwOgzJ6YhHqZx_sFzjTCRQE7apVro1jY8T-ojlSquE9g/exec"
+  },
+  "visitCounter": {
+    "enabled": true,
+    "spec": "references/visit-counter.md",
+    "backend": "gas-shared"
+  },
+  "exploreLive": {
+    "enabled": true,
+    "spec": "references/explore-and-live.md",
+    "features": [
+      "guidedTour",
+      "walkMode",
+      "styleSwitch",
+      "realPlace",
+      "weatherBoard",
+      "meteorShower",
+      "seaGuide",
+      "paletteDeck"
+    ],
+    "liveData": [
+      {
+        "id": "weather",
+        "source": "Open-Meteo",
+        "url": "https://api.open-meteo.com/v1/forecast",
+        "license": "CC BY 4.0",
+        "keyRequired": false
+      }
+    ]
+  },
+  "release": {
+    "version": 1,
+    "basedOn": null,
+    "updatedAt": "2026-11-29",
+    "history": [
+      {
+        "version": 1,
+        "date": "2026-11-29",
+        "summary": "第一版"
+      }
+    ]
+  },
+  "publishMaterials": false,
+  "approvedChanges": {
+    "date": "2026-11-29",
+    "map": "五島原創示意配置，非實地重建",
+    "weatherBoard": "中央島港口，不新增島嶼",
+    "sources": "採用佛光永續島_造島提示詞與查證資料.md，公開事實另行查證",
+    "demo": "原創角色、建築、任務、對話、動物分布與遊戲數值"
+  }
+}
