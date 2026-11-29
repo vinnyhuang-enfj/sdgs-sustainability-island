@@ -30,3 +30,5 @@
 @keyframes rc-pop { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .pop { animation: none; } .rc-actions button:hover { transform: none; } }
 @media (max-width: 600px) { .rc-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* 3D 場景裡的居民對話泡泡：面板開啟時也要能點（放在遮罩之上） */
+.speech-bubble { z-index: 22 !important; }
