@@ -1,0 +1,32 @@
+/* 島上居民卡：對話泡泡、故事進度、四個動作按鈕與展開內容 */
+.npc-card.rc { padding: 18px; }
+.rc-head { display: flex; gap: 12px; align-items: center; }
+.rc-head small { display: block; margin-top: 3px; }
+.rc-bubble { position: relative; margin: 14px 0 12px; padding: 14px 16px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+.rc-bubble::before { content: ""; position: absolute; top: -7px; left: 22px; width: 12px; height: 12px; background: var(--surface); border-left: 1px solid var(--line); border-top: 1px solid var(--line); transform: rotate(45deg); }
+.npc-card .rc-line { margin: 0; line-height: 1.75; }
+.rc-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: .75rem; color: var(--muted); }
+.rc-dots { display: flex; gap: 5px; }
+.rc-dots i { width: 7px; height: 7px; border-radius: 50%; background: #245d4430; }
+.rc-dots i.on { background: var(--primary); }
+.rc-actions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.npc-card .rc-actions button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 64px; padding: 10px 6px; border-radius: 14px; font-size: .85rem; font-weight: 700; background: var(--surface); border: 1px solid var(--line); color: var(--ink); cursor: pointer; transition: background-color .2s, border-color .2s, transform .15s; }
+.rc-actions button .ic { font-size: 1.2rem; line-height: 1; }
+.rc-actions button:hover { background: #eef3e6; border-color: #3f7d3a66; transform: translateY(-1px); }
+.rc-actions button.rc-primary { border-color: #3f7d3a; color: #215c43; }
+.npc-card .rc-actions button.active { background: #215c43; border-color: #215c43; color: #fff; }
+.rc-actions button:focus-visible { outline: 3px solid rgba(33, 92, 67, .35); outline-offset: 2px; }
+.rc-detail { margin-top: 12px; padding: 14px 16px; border-radius: 14px; background: var(--surface); border: 1px dashed #3f7d3a66; }
+.rc-detail h4 { margin: 0 0 6px; font-size: .98rem; color: var(--ink); }
+.npc-card .rc-detail p { margin: 6px 0; font-size: .9rem; line-height: 1.7; }
+.rc-detail ul { margin: 4px 0 8px; padding-left: 1.3em; font-size: .9rem; line-height: 1.8; }
+.rc-detail .row { margin-top: 10px; }
+.rc-detail .row button { font-size: .88rem; }
+.rc-trade { display: flex; align-items: center; justify-content: center; gap: 18px; padding: 8px 0 4px; }
+.rc-trade > span:not(.rc-arrow) { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: .82rem; color: var(--muted); }
+.rc-trade b { font-size: 1.8rem; line-height: 1.2; }
+.rc-arrow { font-size: 1.4rem; color: var(--primary); font-weight: 700; }
+.pop { animation: rc-pop .32s ease; }
+@keyframes rc-pop { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } .rc-actions button:hover { transform: none; } }
+@media (max-width: 600px) { .rc-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
