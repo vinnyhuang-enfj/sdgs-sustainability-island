@@ -10,7 +10,7 @@
   <link rel="icon" href="./assets/lotus.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./guestbook.css">
   <link rel="stylesheet" href="./visit-counter.css">
-  <link rel="stylesheet" href="./styles.css?v=20261201_font">
+  <link rel="stylesheet" href="./styles.css?v=20261201_layout">
   <link rel="stylesheet" href="./platform-bridge.css">
   <link rel="stylesheet" href="./resident-card.css">
   <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/controls/OrbitControls.js":"./vendor/three/OrbitControls.js","three/addons/renderers/CSS2DRenderer.js":"./vendor/three/CSS2DRenderer.js"}}</script>
@@ -25,10 +25,10 @@
     <header class="topbar">
       <button class="brand" data-action="home" aria-label="佛光永續島，回到全景"><img src="./assets/lotus.svg" alt="" width="44" height="44"><span><b>佛光永續島</b><small>善意，在這裡生根</small></span></button>
       <nav class="top-actions" aria-label="主要工具">
-        <button type="button" id="back-toolbox" class="back-toolbox" hidden><span aria-hidden="true">←</span><span>返回智慧工具箱</span></button>
         <button data-action="list"><span>☷</span><span>地點清單</span></button>
         <button data-action="passport"><span>▧</span><span>任務簿</span></button>
         <button data-action="settings" aria-label="開啟設定與更多功能"><span>⚙</span><span>設定</span></button>
+        <button type="button" id="back-toolbox" class="back-toolbox" hidden><span aria-hidden="true">←</span><span>返回智慧工具箱</span></button>
       </nav>
     </header>
     <div class="sky-hud"><span id="clock">☀ 白天</span><button data-action="weather" id="weather-mini">港口天氣</button></div>

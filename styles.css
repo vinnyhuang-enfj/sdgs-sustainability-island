@@ -36,3 +36,5 @@ body h3, body h4, body h5, body h6 { font-weight: 700 !important; }
 body .font-light, body .font-normal, body .font-medium { font-weight: 400 !important; }
 body .font-semibold { font-weight: 700 !important; }
 body small:not(.font-semibold):not(.font-bold):not(.font-extrabold):not(.font-black), body figcaption, body caption, body .text-xs:not(.font-semibold):not(.font-bold):not(.font-extrabold):not(.font-black), body [class*="text-[10px]"]:not(.font-semibold):not(.font-bold):not(.font-extrabold):not(.font-black), body [class*="text-[11px]"]:not(.font-semibold):not(.font-bold):not(.font-extrabold):not(.font-black) { font-weight: 300; }
+/* 2026-12-01 桌機版面：左欄（人次→SDGs→玩家）、右上返回鈕置尾、資料來源移至右下 */
+@media (min-width:1051px) and (min-height:501px){.visit-pill{position:absolute;top:96px;left:40px;right:auto;bottom:auto}.sdg-entry{top:136px}.player-hud{top:222px;left:40px;bottom:auto}.scene-tools{top:calc(50% - 30px)}.bottom-note button[data-action=sources]{position:absolute;right:calc(min(450px,50vw - 16px) - 50vw + 24px);bottom:14px}}
